@@ -1,3 +1,5 @@
+[Click here to play](https://modega.github.io/out-of-office/)
+
 # Out of Office
 
 An endless runner on a Caribbean island, built with vanilla three.js by an AI coding agent from a written spec and a single prompt.
@@ -52,6 +54,8 @@ Everything else in the repository came out of that session: the tooling setup, t
 The session ran unattended. A few commands were declined by its automatic permission checks, and no one was there to approve them. The most important one was running the unit-test suite, so the "tests pass" item of the Definition of done was only ticked after the session, by hand. Small clean-ups the checks also blocked, like deleting a temporary script, were done by hand too.
 
 ## Play it
+
+[Play It Here](https://modega.github.io/out-of-office/)
 
 ### Requirements
 
