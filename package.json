@@ -1,0 +1,31 @@
+{
+  "name": "out-of-office",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Out of Office: a procedural three.js endless runner on a Caribbean island.",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "lint": "eslint .",
+    "format": "prettier --write .",
+    "typecheck": "tsc -p jsconfig.json --noEmit",
+    "test": "vitest run"
+  },
+  "license": "ISC",
+  "dependencies": {
+    "lil-gui": "0.21.0",
+    "stats.js": "0.17.0",
+    "three": "0.187.0",
+    "zustand": "5.1.0"
+  },
+  "devDependencies": {
+    "@types/three": "0.187.0",
+    "eslint": "9.39.5",
+    "prettier": "3.10.2",
+    "typescript": "7.0.2",
+    "vite": "6.4.6",
+    "vitest": "4.1.12"
+  }
+}

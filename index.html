@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Out of Office</title>
+  </head>
+  <body>
+    <div id="app"></div>
+
+    <div id="ui">
+      <div id="hud" class="hidden">
+        <div class="hud-stats">
+          <div class="stat">
+            <span class="label">Distance</span><span id="hud-metres">0</span
+            ><span class="unit">m</span>
+          </div>
+          <div class="stat"><span class="label">Coins</span><span id="hud-coins">0</span></div>
+          <div class="stat score">
+            <span class="label">Score</span><span id="hud-score">0</span
+            ><span id="hud-multiplier" class="badge hidden">×2</span>
+          </div>
+        </div>
+        <div id="hud-powerups">
+          <div class="powerup hidden" data-type="magnet">
+            <div class="ring"></div>
+            <span class="icon">🕶️</span>
+          </div>
+          <div class="powerup hidden" data-type="shield">
+            <div class="ring"></div>
+            <span class="icon">🛟</span>
+          </div>
+          <div class="powerup hidden" data-type="multiplier">
+            <div class="ring"></div>
+            <span class="icon">🍹</span>
+          </div>
+          <div class="powerup hidden" data-type="dash">
+            <div class="ring"></div>
+            <span class="icon">🥥</span>
+          </div>
+        </div>
+        <div id="wife-meter" title="How close his wife is">
+          <span class="wife-label">Wife</span>
+          <div class="wife-track">
+            <div id="wife-marker">📱</div>
+            <div class="gary-marker">🏃</div>
+          </div>
+        </div>
+        <div id="turn-hint" class="hidden">
+          <span id="turn-left" class="turn-arrow">◀ A</span>
+          <span class="turn-text">TURN</span>
+          <span id="turn-right" class="turn-arrow">D ▶</span>
+        </div>
+        <div id="toast" class="hidden"></div>
+      </div>
+
+      <div id="mute-indicator" class="hidden">🔇 Muted (M)</div>
+
+      <section id="title-screen" class="screen">
+        <h1>Out of Office</h1>
+        <p class="story">
+          Gary finally took a vacation and is far too happy to go back. His wife is chasing him with
+          his ringing work phone. Run!
+        </p>
+        <ul class="controls">
+          <li><kbd>W</kbd>/<kbd>Space</kbd> Jump</li>
+          <li><kbd>S</kbd> Slide</li>
+          <li><kbd>A</kbd>/<kbd>D</kbd> Change lane · turn at junctions</li>
+          <li><kbd>Esc</kbd>/<kbd>P</kbd> Pause</li>
+          <li><kbd>M</kbd> Mute</li>
+        </ul>
+        <p class="best">Best: <span id="title-best">0</span></p>
+        <p class="prompt">Press any key</p>
+      </section>
+
+      <section id="pause-screen" class="screen hidden">
+        <h2>Paused</h2>
+        <p>Press <kbd>Esc</kbd> or <kbd>P</kbd> to resume</p>
+      </section>
+
+      <section id="gameover-screen" class="screen hidden">
+        <h2 id="go-cause">Caught slacking</h2>
+        <table class="breakdown">
+          <tbody>
+            <tr>
+              <td>Metres</td>
+              <td id="go-metres">0</td>
+            </tr>
+            <tr>
+              <td>Coins (<span id="go-coin-count">0</span> × 1.2)</td>
+              <td id="go-coins">0</td>
+            </tr>
+            <tr>
+              <td>Multiplier bonus</td>
+              <td id="go-bonus">0</td>
+            </tr>
+            <tr class="total">
+              <td>Score</td>
+              <td id="go-total">0</td>
+            </tr>
+          </tbody>
+        </table>
+        <p class="best">Best: <span id="go-best">0</span></p>
+        <p id="go-record" class="record hidden">New record!</p>
+        <button id="restart-btn" type="button">Run again <small>(Space / Enter)</small></button>
+      </section>
+    </div>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
