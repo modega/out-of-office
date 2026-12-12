@@ -13,7 +13,7 @@
     "typecheck": "tsc -p jsconfig.json --noEmit",
     "test": "vitest run"
   },
-  "license": "ISC",
+  "license": "MIT",
   "dependencies": {
     "lil-gui": "0.21.0",
     "stats.js": "0.17.0",
